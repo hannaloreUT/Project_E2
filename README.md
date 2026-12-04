@@ -12,13 +12,15 @@ The aim of this project is to analyze Netflix movies and TV shows and predict th
 The project follows the CRISP-DM methodology and compares different regression models to determine which method provides the best prediction performance.
 
 ## Main results
-- The Netflix and IMDb datasets were matched by title, type (movie / TV show) and year. The final dataset contains 6923 titles with at least 100 IMDb votes.
+- The Netflix and IMDb datasets were matched by title, type (movie / TV show) and year. The final dataset contains 6952 titles with at least 100 IMDb votes.
 - We compared a baseline (always predicting the mean rating) with Ridge Regression, Random Forest and Histogram Gradient Boosting.
-- The tuned Histogram Gradient Boosting model performed best. On the test set it achieved an MAE of 0.678 rating points (baseline: 0.903, about 25% better), and 77.6% of its predictions were within one rating point of the actual IMDb rating.
+- The tuned Histogram Gradient Boosting model performed best. On the test set it achieved an MAE of 0.694 rating points (baseline: 0.924, about 25% better), and 77.6% of its predictions were within one rating point of the actual IMDb rating.
 - The most important features were duration, release year and the number of listed actors.
 - The model is useful for comparing and shortlisting titles, but not precise enough to be the only basis for a decision.
 
 ## Repository contents
+- `Graphs` - contains graphs made in `IDS2026_HW10.ipynb` and used for poster
+- `E2.pdf` - our poster
 - `IDS2026_HW07.ipynb` - business understanding and data understanding (CRISP-DM steps 1-2)
 - `IDS2026_HW10.ipynb` - data preparation, modeling, evaluation and graphs (CRISP-DM steps 3-6); this is the main analysis
 - `README.md` - this file
