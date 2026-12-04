@@ -19,7 +19,7 @@ The project follows the CRISP-DM methodology and compares different regression m
 - The model is useful for comparing and shortlisting titles, but not precise enough to be the only basis for a decision.
 
 ## Repository contents
-- `Graphs` - contains graphs made in `IDS2026_HW10.ipynb` and used for poster
+- `Graphs/` -contains visualizations generated in IDS2026_HW10.ipynb and used in the project poster.
 - `E2.pdf` - our poster
 - `IDS2026_HW07.ipynb` - business understanding and data understanding (CRISP-DM steps 1-2)
 - `IDS2026_HW10.ipynb` - data preparation, modeling, evaluation and graphs (CRISP-DM steps 3-6); this is the main analysis
